@@ -4,3 +4,7 @@ Student List:
 1. Ali
 2. Aysel
 3. Murad
+Student Grades:
+Ali - 90
+Aysel - 95
+Murad - 85
