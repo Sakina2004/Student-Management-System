@@ -1,0 +1,6 @@
+Student Management System
+
+Development Strategy:
+Trunk-Based Development
+
+Version: 1.1
