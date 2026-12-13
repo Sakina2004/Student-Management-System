@@ -1,0 +1,7 @@
+Student Management System
+Version: 1.0
+
+Release Notes:
+- Student list management added.
+- Student grades management added.
+- Initial version prepared for release.
